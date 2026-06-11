@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card Component Demo</title>
+  <link rel="stylesheet" href="card.css">
+  <style>
+    body {
+      background-color: #f5f5f5;
+      padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    h1 { text-align: center; color: #333; margin-bottom: 8px; }
+    h2 { color: #555; margin: 32px 0 16px; padding-left: 16px; border-left: 4px solid #4a90d9; }
+    .demo-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+    }
+    .demo-grid .card { flex: 1; min-width: 260px; max-width: 380px; }
+    .subtitle { text-align: center; color: #888; margin-bottom: 32px; }
+  </style>
+</head>
+<body>
+
+  <h1>Card Component Demo</h1>
+  <p class="subtitle">Resize the browser window to see responsive behavior</p>
+
+  <!-- Section 1: Border Radius Variants -->
+  <h2>Border Radius Variants</h2>
+  <div class="demo-grid">
+    <div class="card card-rounded-sm card-shadow">
+      <div class="card-header"><h3 class="card-title">Small Radius (.card-rounded-sm)</h3></div>
+      <div class="card-body">border-radius: 4px</div>
+    </div>
+    <div class="card card-rounded card-shadow">
+      <div class="card-header"><h3 class="card-title">Default Radius (.card-rounded)</h3></div>
+      <div class="card-body">border-radius: 8px</div>
+    </div>
+    <div class="card card-rounded-lg card-shadow">
+      <div class="card-header"><h3 class="card-title">Large Radius (.card-rounded-lg)</h3></div>
+      <div class="card-body">border-radius: 16px</div>
+    </div>
+  </div>
+
+  <!-- Section 2: Shadow Variants -->
+  <h2>Shadow Variants</h2>
+  <div class="demo-grid">
+    <div class="card card-rounded card-shadow-sm">
+      <div class="card-header"><h3 class="card-title">Small Shadow (.card-shadow-sm)</h3></div>
+      <div class="card-body">A subtle shadow for flat design aesthetics.</div>
+    </div>
+    <div class="card card-rounded card-shadow">
+      <div class="card-header"><h3 class="card-title">Default Shadow (.card-shadow)</h3></div>
+      <div class="card-body">A medium shadow for standard elevation.</div>
+    </div>
+    <div class="card card-rounded card-shadow-lg">
+      <div class="card-header"><h3 class="card-title">Large Shadow (.card-shadow-lg)</h3></div>
+      <div class="card-body">A prominent shadow for high emphasis elements.</div>
+    </div>
+  </div>
+
+  <!-- Section 3: Hover & Full Example -->
+  <h2>Interactive Card with Full Structure</h2>
+  <div class="demo-grid">
+    <div class="card card-rounded card-shadow card-hoverable">
+      <div class="card-header">
+        <h3 class="card-title">Hoverable Card</h3>
+      </div>
+      <div class="card-body">
+        Hover over this card to see the elevation and shadow transition effect.
+        This card uses <code>.card-hoverable</code> class.
+      </div>
+      <div class="card-footer">
+        <small>Footer area with .card-footer</small>
+      </div>
+    </div>
+    <div class="card card-rounded-lg card-shadow-lg">
+      <div class="card-header">
+        <h3 class="card-title">Large Rounded + Large Shadow</h3>
+      </div>
+      <div class="card-body">
+        Combining <code>.card-rounded-lg</code> and <code>.card-shadow-lg</code>
+        for maximum visual impact.
+      </div>
+      <div class="card-footer">
+        <small>Card footer content</small>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
