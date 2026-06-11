@@ -1,0 +1,161 @@
+/* =========================================
+   Card Component - CSS Class System
+   ========================================= */
+
+/* --- Base Card --- */
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  box-sizing: border-box;
+}
+
+/* --- Card Sections --- */
+.card__header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.card__body {
+  padding: 20px;
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333333;
+}
+
+.card__footer {
+  padding: 12px 20px;
+  border-top: 1px solid #e0e0e0;
+  background-color: #fafafa;
+  font-size: 13px;
+  color: #666666;
+}
+
+/* --- Card Image --- */
+.card__image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* --- Border Radius Modifiers --- */
+.card--rounded {
+  border-radius: 8px;
+}
+
+.card--rounded-sm {
+  border-radius: 4px;
+}
+
+.card--rounded-lg {
+  border-radius: 16px;
+}
+
+.card--rounded-full {
+  border-radius: 9999px;
+}
+
+/* --- Shadow Modifiers --- */
+.card--shadow {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card--shadow-md {
+  border: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card--shadow-lg {
+  border: none;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Hover Effect --- */
+.card--hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* --- Card Layout Modifiers --- */
+.card--horizontal {
+  flex-direction: row;
+}
+
+.card--horizontal .card__image {
+  width: 200px;
+  height: auto;
+  object-fit: cover;
+}
+
+/* --- Responsive Card --- */
+.card--responsive {
+  width: 100%;
+}
+
+/* Responsive grid container */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding: 16px;
+}
+
+/* --- Tablet (>= 640px) --- */
+@media (min-width: 640px) {
+  .card--responsive {
+    max-width: 600px;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .card__header {
+    padding: 20px 24px;
+    font-size: 20px;
+  }
+
+  .card__body {
+    padding: 24px;
+  }
+
+  .card__footer {
+    padding: 14px 24px;
+  }
+}
+
+/* --- Desktop (>= 1024px) --- */
+@media (min-width: 1024px) {
+  .card--responsive {
+    max-width: 480px;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    padding: 24px;
+  }
+
+  .card__header {
+    padding: 24px 28px;
+    font-size: 22px;
+  }
+
+  .card__body {
+    padding: 28px;
+  }
+
+  .card__footer {
+    padding: 16px 28px;
+  }
+}
